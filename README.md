@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **shaikh-al-baqai/shaikh-al-baqai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +13,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<footer>
+  <p>&copy; 2026 आपकीवेबसाइट.co.in. All Rights Reserved.</p## Hi there
+<!--
