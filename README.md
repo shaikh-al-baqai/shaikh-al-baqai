@@ -14,5 +14,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <footer>
-  <p>&copy; 2026 आपकीवेबसाइट.co.in. All Rights Reserved.</p## Hi there
+  <p>&copy; 2000 आपकीवेबसाइट.co.in. All Rights Reserved.</p## Hi there
 <!--
